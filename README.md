@@ -18,7 +18,7 @@ Inverse kinematics (IK) implementation on a 2D articulated arm, written in MATLA
 
 ### Incremental solver
 * The pseudoinverse of the Jacobian (`pinv`) maps the position error to angle increments
-* Angles are updated with a learning rate (`lr`) on each step instead of jumping directly to the solution
+* Angles are updated with a learning rate on each step instead of jumping directly to the solution
 * The process repeats until the end effector is within a configurable error tolerance of the target
 <p align = "center">
   <img width="530" height="532" alt="IK" src="https://github.com/user-attachments/assets/50d2b2b8-414b-4425-9805-496f7c650699" />
