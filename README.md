@@ -1,6 +1,6 @@
 ## Project Information
 * **Creation date**: December 18, 2025
-* **Context:** Master's Degree Project
+* **Context**: Master's Degree Project
 
 ## Overview
 Inverse kinematics (IK) implementation on a 2D articulated arm, written in MATLAB. The goal is for the end effector of the arm to reach a random target position, different on every execution.
